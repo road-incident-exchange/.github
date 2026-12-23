@@ -1,3 +1,5 @@
+<img src="https://raw.githubusercontent.com/road-incident-exchange/.github/main/logo/logo.svg" alt="" width="96" height="96">
+
 # Road Incident Exchange
 
 A small open format to exchange road incidents (closures, works and accidents) between applications, as GeoJSON.
